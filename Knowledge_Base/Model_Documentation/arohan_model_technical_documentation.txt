@@ -1,0 +1,67 @@
+
+AROHAN AI - MODEL TECHNICAL DOCUMENTATION
+
+SECTION 1: RESPIRATORY SOUND CLASSIFICATION
+
+Dataset:
+Fortis Pulmonary/Lung Sound Dataset.
+
+Classification categories:
+1. Crackles
+2. Wheezing
+3. Normal respiratory sounds
+4. Bronchial breath sounds
+5. Rhonchi
+
+Feature extraction:
+112 audio features.
+
+Algorithms:
+1. Random Forest
+2. Support Vector Machine (SVM)
+
+Random Forest accuracy: 77.64%
+Macro F1-score: 0.5797
+Weighted F1-score: 0.7770
+
+Limitations:
+- Limited representation of normal respiratory recordings.
+- Performance varies across sound categories.
+- Evaluation uses a recording-level split, not a confirmed patient-level split.
+- Respiratory sound classification does not establish cardiovascular disease.
+
+SECTION 2: PCG HEART SOUND CLASSIFICATION
+
+Dataset:
+CirCor DigiScope Phonocardiogram Dataset.
+
+Patients: 942
+Recordings: 3163
+
+Classification:
+0. Normal clinical outcome
+1. Abnormal clinical outcome
+
+Feature extraction:
+36 audio features.
+
+Algorithms:
+1. Random Forest
+2. Support Vector Machine (SVM)
+
+Random Forest accuracy: 57.14%
+Macro F1-score: 0.5655
+Weighted F1-score: 0.5674
+
+Limitations:
+- The dataset represents a pediatric Brazilian cohort.
+- The model predicts the dataset's Normal/Abnormal clinical outcome.
+- Abnormal outcome does not necessarily establish cardiovascular disease.
+- The model is not clinically validated for Indian adults.
+
+SECTION 3: OVERALL PROJECT LIMITATIONS
+
+- Both models use separate datasets and classification targets.
+- The models are independently trained.
+- No paired multimodal patient dataset is currently available.
+- The system is a research prototype, not a clinical diagnostic tool.

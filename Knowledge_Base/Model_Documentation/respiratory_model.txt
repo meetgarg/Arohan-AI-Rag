@@ -1,0 +1,27 @@
+
+AROHAN AI - RESPIRATORY SOUND CLASSIFICATION MODEL
+
+Dataset: Fortis Pulmonary/Lung Sound Dataset
+
+Classification categories:
+1. Crackles
+2. Wheezing
+3. Normal respiratory sounds
+4. Bronchial breath sounds
+5. Rhonchi
+
+Feature extraction:
+112 audio features
+
+Algorithms:
+1. Random Forest
+2. Support Vector Machine (SVM)
+
+Random Forest baseline accuracy: 77.64%
+
+Purpose:
+Classify respiratory audio recordings into respiratory sound categories.
+
+Limitation:
+This model classifies respiratory sounds. It does not independently
+diagnose cardiovascular disease.

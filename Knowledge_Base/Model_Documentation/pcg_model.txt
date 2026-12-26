@@ -1,0 +1,27 @@
+
+AROHAN AI - PCG HEART SOUND CLASSIFICATION MODEL
+
+Dataset: CirCor DigiScope Phonocardiogram Dataset
+
+Patients: 942
+Recordings: 3163
+
+Classification:
+1. Normal
+2. Abnormal
+
+Feature extraction:
+36 audio features
+
+Algorithms:
+1. Random Forest
+2. Support Vector Machine (SVM)
+
+Random Forest baseline accuracy: 57.14%
+
+Purpose:
+Classify PCG recordings according to the dataset's clinical outcome labels.
+
+Limitation:
+Abnormal clinical outcome does not necessarily mean cardiovascular disease.
+This model is not a validated CVD diagnostic system.

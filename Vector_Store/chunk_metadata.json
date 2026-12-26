@@ -1,0 +1,32 @@
+[
+    {
+        "content": "AROHAN AI - RESPIRATORY SOUND CLASSIFICATION MODEL\n\nDataset: Fortis Pulmonary/Lung Sound Dataset\n\nClassification categories:\n1. Crackles\n2. Wheezing\n3. Normal respiratory sounds\n4. Bronchial breath sounds\n5. Rhonchi\n\nFeature extraction:\n112 audio features\n\nAlgorithms:\n1. Random Forest\n2. Support Vector Machine (SVM)\n\nRandom Forest baseline accuracy: 77.64%\n\nPurpose:\nClassify respiratory audio recordings into respiratory sound categories.\n\nLimitation:\nThis model classifies respiratory sounds. It does not independently\ndiagnose cardiovascular disease.",
+        "source": "respiratory_model.txt",
+        "category": "Model_Documentation",
+        "chunk_id": 0
+    },
+    {
+        "content": "AROHAN AI - PCG HEART SOUND CLASSIFICATION MODEL\n\nDataset: CirCor DigiScope Phonocardiogram Dataset\n\nPatients: 942\nRecordings: 3163\n\nClassification:\n1. Normal\n2. Abnormal\n\nFeature extraction:\n36 audio features\n\nAlgorithms:\n1. Random Forest\n2. Support Vector Machine (SVM)\n\nRandom Forest baseline accuracy: 57.14%\n\nPurpose:\nClassify PCG recordings according to the dataset's clinical outcome labels.\n\nLimitation:\nAbnormal clinical outcome does not necessarily mean cardiovascular disease.\nThis model is not a validated CVD diagnostic system.",
+        "source": "pcg_model.txt",
+        "category": "Model_Documentation",
+        "chunk_id": 0
+    },
+    {
+        "content": "AROHAN AI - MODEL TECHNICAL DOCUMENTATION\n\nSECTION 1: RESPIRATORY SOUND CLASSIFICATION\n\nDataset:\nFortis Pulmonary/Lung Sound Dataset.\n\nClassification categories:\n1. Crackles\n2. Wheezing\n3. Normal respiratory sounds\n4. Bronchial breath sounds\n5. Rhonchi\n\nFeature extraction:\n112 audio features.\n\nAlgorithms:\n1. Random Forest\n2. Support Vector Machine (SVM)\n\nRandom Forest accuracy: 77.64%\nMacro F1-score: 0.5797\nWeighted F1-score: 0.7770\n\nLimitations:\n- Limited representation of normal respiratory recordings.\n- Performance varies across sound categories.\n- Evaluation uses a recording-level split, not a confirmed patient-level split.\n- Respiratory sound classification does not establish cardiovascular disease.\n\nSECTION 2: PCG HEART SOUND CLASSIFICATION",
+        "source": "arohan_model_technical_documentation.txt",
+        "category": "Model_Documentation",
+        "chunk_id": 0
+    },
+    {
+        "content": "SECTION 2: PCG HEART SOUND CLASSIFICATION\n\nDataset:\nCirCor DigiScope Phonocardiogram Dataset.\n\nPatients: 942\nRecordings: 3163\n\nClassification:\n0. Normal clinical outcome\n1. Abnormal clinical outcome\n\nFeature extraction:\n36 audio features.\n\nAlgorithms:\n1. Random Forest\n2. Support Vector Machine (SVM)\n\nRandom Forest accuracy: 57.14%\nMacro F1-score: 0.5655\nWeighted F1-score: 0.5674\n\nLimitations:\n- The dataset represents a pediatric Brazilian cohort.\n- The model predicts the dataset's Normal/Abnormal clinical outcome.\n- Abnormal outcome does not necessarily establish cardiovascular disease.\n- The model is not clinically validated for Indian adults.\n\nSECTION 3: OVERALL PROJECT LIMITATIONS",
+        "source": "arohan_model_technical_documentation.txt",
+        "category": "Model_Documentation",
+        "chunk_id": 1
+    },
+    {
+        "content": "SECTION 3: OVERALL PROJECT LIMITATIONS\n\n- Both models use separate datasets and classification targets.\n- The models are independently trained.\n- No paired multimodal patient dataset is currently available.\n- The system is a research prototype, not a clinical diagnostic tool.",
+        "source": "arohan_model_technical_documentation.txt",
+        "category": "Model_Documentation",
+        "chunk_id": 2
+    }
+]
