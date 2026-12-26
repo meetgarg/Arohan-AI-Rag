@@ -1,20 +1,18 @@
-
 __pycache__/
-*.pyc
-.env
+*.py[cod]
 .ipynb_checkpoints/
+.env
 .DS_Store
 
-# Large datasets and recordings
+# Raw datasets and temporary audio
 *.wav
 *.mp3
 *.hea
 *.tsv
 *.npy
 
-# Model files
-*.pkl
-*.joblib
-
 # Logs
 *.log
+Logs/*
+
+# Allow trained model files to be uploaded
